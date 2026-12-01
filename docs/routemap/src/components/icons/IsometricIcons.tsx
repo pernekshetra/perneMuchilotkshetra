@@ -32,39 +32,82 @@ export const IsometricIcon = React.memo(function IsometricIcon({ id, className }
 
 function renderIsoLandmark(id: string): React.ReactNode {
   switch (id) {
-    // ★ PERNE KSHETRA — Grand Kerala Temple Gopuram + Muchilot Bhagavathi Golden Crest
+    // ★ PERNE KSHETRA — Main shrine: tiled roof, naga hood, carved gable, flower garlands and lattice wall
     case 'perne':
       return (
         <g>
-          {/* Radiant golden temple aura */}
-          <ellipse cx="70" cy="112" rx="50" ry="16" fill="#ffd166" opacity="0.34" />
-          {/* Temple plinth (isometric base) */}
-          <polygon points="24,99 70,118 116,99 70,82" fill="#f3dfc1" />
-          <polygon points="24,99 70,118 70,124 24,105" fill="#d4b589" />
-          <polygon points="116,99 70,118 70,124 116,105" fill="#b08b5b" />
-          {/* Sanctum walls */}
-          <polygon points="36,96 70,110 70,82 36,68" fill="#fff5e0" />
-          <polygon points="104,96 70,110 70,82 104,68" fill="#e5cfa8" />
-          {/* Sanctum doorway */}
-          <polygon points="48,101 58,105 58,86 48,82" fill="#5e1414" />
-          {/* Lower sloped Kerala roof */}
-          <polygon points="26,72 70,90 114,72 70,54" fill="#b82924" />
-          <polygon points="26,72 70,90 70,95 26,77" fill="#8b1e1e" />
-          <polygon points="114,72 70,90 70,95 114,77" fill="#6b1212" />
-          {/* Upper tier roof */}
-          <polygon points="42,58 70,70 98,58 70,44" fill="#d9422b" />
-          <polygon points="42,58 70,70 70,74 42,62" fill="#9e1b1b" />
-          {/* Muchilot Bhagavathi Mudi / Crown crest */}
-          <path d="M52,50 C52,32 61,20 70,12 C79,20 88,32 88,50 Z" fill="#c92a2a" stroke="#f5c451" strokeWidth="2.5" />
-          <circle cx="70" cy="37" r="9.5" fill="#fff7d6" stroke="#e6a117" strokeWidth="2" />
-          <text x="70" y="42" textAnchor="middle" fill="#8b1e1e" fontSize="14" fontWeight="800" fontFamily="serif">
-            ॐ
-          </text>
-          {/* Golden Kalasha finial */}
-          <circle cx="70" cy="9" r="4.5" fill="#ffd166" stroke="#8b1e1e" strokeWidth="1.5" />
-          {/* Brass Deepam lamps flanking entrance */}
-          <circle cx="33" cy="92" r="3.5" fill="#ffbe3b" />
-          <circle cx="107" cy="92" r="3.5" fill="#ffbe3b" />
+          {/* Temple yard */}
+          <ellipse cx="70" cy="110" rx="66" ry="19" fill="#ffd166" opacity="0.3" />
+          <ellipse cx="70" cy="110" rx="60" ry="16" fill="#c98f68" opacity="0.75" />
+          {/* Laterite plinth and steps */}
+          <path d="M60.4,123.9L6.7,112.5L6.7,104.8L60.4,116.2Z" fill="#a2503f" />
+          <path d="M60.4,123.9L120,101L120,93.3L60.4,116.2Z" fill="#7d372c" />
+          <path d="M60.4,116.2L6.7,104.8L66.3,81.9L120,93.3Z" fill="#c57a64" />
+          <path d="M6.7,111.4L60.4,122.8L120,99.9" fill="none" stroke="#8f8d8a" strokeWidth="2.2" />
+          <path d="M6.7,107.7L60.4,119.2L120,96.3" fill="none" stroke="#d79a85" strokeWidth="0.66" />
+          <path d="M31.3,119.7L16.8,116.6L16.8,110.7L31.3,113.7Z" fill="#93402f" />
+          <path d="M31.3,119.7L34.6,118.4L34.6,112.5L31.3,113.7Z" fill="#6d2c22" />
+          <path d="M31.3,113.7L16.8,110.7L20.1,109.4L34.6,112.5Z" fill="#cf8872" />
+          <path d="M28,121L13.5,117.9L13.5,114.6L28,117.7Z" fill="#93402f" />
+          <path d="M28,121L34.6,118.4L34.6,115.1L28,117.7Z" fill="#6d2c22" />
+          <path d="M28,117.7L13.5,114.6L20.1,112L34.6,115.1Z" fill="#cf8872" />
+          {/* Porch, dark doorway and brass lamp */}
+          <path d="M72.3,108.6L28.9,99.3L28.9,59.7L72.3,69Z" fill="#6b3428" />
+          <path d="M33,91.4L44.4,93.8L44.4,63L33,60.6Z" fill="#b8733c" />
+          <path d="M33,88.1L44.4,90.5M33,84.8L44.4,87.2M33,81.5L44.4,83.9M33,78.2L44.4,80.6M33,74.9L44.4,77.3M33,71.6L44.4,74M33,68.3L44.4,70.7M33,65L44.4,67.4" fill="none" stroke="#7c4424" strokeWidth="0.88" />
+          <path d="M57.8,105.5L46.4,103.1L46.4,63.5L57.8,65.9Z" fill="#21100d" />
+          {/* Wooden lattice wall on a moulded laterite base */}
+          <path d="M72.3,108.6L111.1,93.7L111.1,54.1L72.3,69Z" fill="#8f4f2b" />
+          <path d="M74.2,98L74.2,68.3M80.2,95.7L80.2,66M86.2,93.4L86.2,63.7M92.2,91.1L92.2,61.4M98.2,88.8L98.2,59.1M104.1,86.5L104.1,56.8M110.1,84.2L110.1,54.5M74.2,98L110.1,84.2M74.2,91.4L110.1,77.6M74.2,84.8L110.1,71M74.2,78.2L110.1,64.4M74.2,71.6L110.1,57.8" fill="none" stroke="#54280f" strokeWidth="2.31" />
+          <path d="M74.2,98L74.2,68.3M80.2,95.7L80.2,66M86.2,93.4L86.2,63.7M92.2,91.1L92.2,61.4M98.2,88.8L98.2,59.1M104.1,86.5L104.1,56.8M110.1,84.2L110.1,54.5M74.2,98L110.1,84.2M74.2,91.4L110.1,77.6M74.2,84.8L110.1,71M74.2,78.2L110.1,64.4M74.2,71.6L110.1,57.8" fill="none" stroke="#c98249" strokeWidth="1.1" />
+          <path d="M73.8,108.9L113.6,93.7L113.6,89.3L73.8,104.5Z" fill="#8a4031" />
+          <path d="M73,104.3L112.3,89.3L112.3,84.4L73,99.5Z" fill="#b3614c" />
+          <path d="M73.8,104.5L113.6,89.3" fill="none" stroke="#dc9a83" strokeWidth="0.99" />
+          <path d="M42.9,109.1v-11M40,109.1h5.7M40.4,99.7h4.8" fill="none" stroke="#e9b23c" strokeWidth="1.65" />
+          <circle cx="42.9" cy="96.3" r="2.09" fill="#ffdf70" />
+          {/* Dark wooden pillars on stepped stone feet */}
+          <path d="M21.8,105.7L18.1,105L18.1,65.4L21.8,66.1Z" fill="#4a2a20" />
+          <path d="M21.8,105.7L25,104.5L25,64.9L21.8,66.1Z" fill="#2c1712" />
+          <path d="M21.8,105.7L16.7,104.6L16.7,93.6L21.8,94.7Z" fill="#7a5545" />
+          <path d="M21.8,105.7L26.2,104.1L26.2,93.1L21.8,94.7Z" fill="#4b3026" />
+          <path d="M58.5,113.6L54.8,112.8L54.8,73.2L58.5,74Z" fill="#4a2a20" />
+          <path d="M58.5,113.6L61.8,112.3L61.8,72.7L58.5,74Z" fill="#2c1712" />
+          <path d="M58.5,113.6L53.4,112.5L53.4,101.5L58.5,102.6Z" fill="#7a5545" />
+          <path d="M58.5,113.6L62.9,111.9L62.9,100.9L58.5,102.6Z" fill="#4b3026" />
+          {/* Tiled roof */}
+          <path d="M60.5,77.2L4.7,65.3L16.6,66.1L60,75.3Z" fill="#3d1512" />
+          <path d="M60.5,77.2L4.7,65.3L21.9,54.5L62.3,63.1Z" fill="#c4705c" />
+          <path d="M60.5,77.2L62.3,63.1L60,64L39.8,36.6L75.2,23L123,53.2Z" fill="#b5604e" />
+          <path d="M61.3,70.8L117,49.5M62.1,64.4L111,45.7M57.2,60.2L105,41.9M53.8,55.5L99.1,38.1M50.3,50.8L93.1,34.4M46.8,46.1L87.1,30.6M43.3,41.3L81.2,26.8" fill="none" stroke="#80382d" strokeWidth="1.21" />
+          <path d="M61.1,72.4L118.5,50.4M61.9,66L112.5,46.6M58.1,61.4L106.5,42.8M54.6,56.7L100.6,39.1M51.1,52L94.6,35.3M47.6,47.2L88.6,31.5M44.2,42.5L82.6,27.7" fill="none" stroke="#dfa08c" strokeWidth="0.88" />
+          <path d="M54.3,75.9L57.8,62.2M48.1,74.6L53.3,61.2M41.9,73.2L48.8,60.3M35.7,71.9L44.3,59.3M29.5,70.6L39.8,58.4M23.3,69.3L35.3,57.4M17.1,68L30.8,56.4M10.9,66.6L26.3,55.5" fill="none" stroke="#8c3a2d" strokeWidth="0.88" />
+          <path d="M60.5,77.2L62.3,63.1" fill="none" stroke="#dd937c" strokeWidth="2.42" strokeLinecap="round" />
+          <path d="M4.7,65.3L21.9,54.5" fill="none" stroke="#dd937c" strokeWidth="1.98" strokeLinecap="round" />
+          <path d="M39.8,36.6L75.2,23L123,53.2" fill="none" stroke="#8a3529" strokeWidth="2.42" strokeLinejoin="round" strokeLinecap="round" />
+          <path d="M60.5,77.2L4.7,65.3L4.7,68.6L60.5,80.5Z" fill="#6e1b1b" />
+          <path d="M60.5,77.2L123,53.2L123,56.5L60.5,80.5Z" fill="#4f1213" />
+          {/* Carved gable */}
+          <path d="M62.3,63.1L21.9,54.5L42.1,35.7Z" fill="#4a1814" />
+          <path d="M49.6,61L49.6,51.4" fill="none" stroke="#c98a52" strokeWidth="1.87" />
+          <path d="M45.9,60.2L45.9,46.4" fill="none" stroke="#b8402f" strokeWidth="2.09" />
+          <path d="M36.4,58.2L36.4,44.4" fill="none" stroke="#b8402f" strokeWidth="2.09" />
+          <path d="M32.6,57.4L32.6,47.8" fill="none" stroke="#c98a52" strokeWidth="1.87" />
+          <path d="M37.4,58.8L37.6,54.1Q38,51.5 39.5,50.8L38.6,48.2L41.1,44.9L43.7,48.2L42.8,50.8Q44.2,51.5 44.6,54.1L44.9,58.8Z" fill="#e58f82" />
+          <path d="M39.3,50L38.6,48.2L41.1,44.9L43.7,48.2L43,50Z" fill="#f0bd45" />
+          <path d="M16.3,58.5L39.8,36L63.3,68.5" fill="none" stroke="#8c211d" strokeWidth="4.84" strokeLinejoin="round" />
+          <path d="M19.9,57.9L39.8,41L59.7,66.4" fill="none" stroke="#e3a552" strokeWidth="1.87" strokeLinejoin="round" strokeLinecap="round" />
+          {/* Flower garlands */}
+          <path d="M6.7,68.8C7,81.6 18.7,84.1 19,71.4ZM19.6,71.6C19.9,84.3 31.6,86.8 31.9,74.2ZM32.5,74.3C32.9,87.1 44.5,89.6 44.8,76.9ZM45.5,77.1C45.8,89.8 57.5,92.3 57.8,79.7Z" fill="#ffe04f" stroke="#f08a1c" strokeWidth="1.65" strokeLinejoin="round" />
+          <path d="M11.3,70L11.3,78.3M14.4,70.7L14.4,79M24.2,72.8L24.2,81.1M27.3,73.4L27.3,81.7M37.1,75.5L37.1,83.8M40.2,76.2L40.2,84.5M50.1,78.3L50.1,86.6M53.2,78.9L53.2,87.2" fill="none" stroke="#fffdf0" strokeWidth="1.21" />
+          <path d="M12.8,70.4L12.8,78.9M25.8,73.1L25.8,81.6M38.7,75.9L38.7,84.4M51.6,78.6L51.6,87.1" fill="none" stroke="#6f2a70" strokeWidth="1.98" />
+          <path d="M5.8,68.6L5.8,89.5M58.7,79.9L58.7,100.8" fill="none" stroke="#f5921e" strokeWidth="2.42" strokeLinecap="round" strokeDasharray="0.22 2.31" />
+          {/* Brass finials and naga hood */}
+          <path d="M72.4,23.5L78,23.5L77.2,21.5Q78.7,19.7 76.6,18Q77.6,16.5 76.1,15.2L75.2,9.9L74.2,15.2Q72.7,16.5 73.8,18Q71.6,19.7 73.1,21.5Z" fill="#f0bd45" stroke="#8a5a14" strokeWidth="0.77" />
+          <path d="M52.7,30.9L59.3,30.9L58.4,28.6Q60.2,26.4 57.6,24.5Q58.8,22.7 57.1,21.2L56,15L54.9,21.2Q53.1,22.7 54.3,24.5Q51.8,26.4 53.6,28.6Z" fill="#f0bd45" stroke="#8a5a14" strokeWidth="0.77" />
+          <path d="M40.4,37.9Q49.7,35.7 49.2,28Q48.6,20.7 41.5,20.9Z" fill="#d9a441" stroke="#7a4f14" strokeWidth="0.77" />
+          <path d="M36.5,37.9Q31.8,33.9 32.3,27.3Q31.3,24.4 33.8,23.4Q34.4,20 37.1,20.7Q38.9,18 40.9,20.3Q43.4,19.1 44.2,22.5Q46.6,23.3 45.9,26.4Q46.8,33.9 42.2,37.9Z" fill="#8a5a22" stroke="#f0c25a" strokeWidth="1.32" strokeLinejoin="round" />
+          <path d="M35.6,24.7L37.6,30.8M39,23.6L39.2,30.8M42.5,24.5L41,30.8" stroke="#f3cf73" strokeWidth="0.88" fill="none" />
+          <path d="M36.6,37.9Q36.5,32.4 39.3,29.7Q42.2,32.4 42.1,37.9Z" fill="#f3cda0" />
         </g>
       );
 
