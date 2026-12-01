@@ -36,7 +36,7 @@ export const MAP_NODES: MapNode[] = [
     y: 1170,
     landmarkTitle: 'Muchilot Bhagavathi Shrine & Gopuram',
     description:
-      'Sacred community temple of Shree Muchilot Bhagavathi nestled in serene Ednad village near Kumbla, celebrated for Kaliyata Mahotsava and Theyyam.',
+      'Sacred community temple of Shree Muchilot Bhagavathi worshipped by Vaniya, Ganiga Community',
     transitTip: '600 m from Perne Bus Stop. Nearest rail: Kumbla (6.2 km) & Kasaragod (14 km).',
     tags: ['Destination', 'Muchilot Bhagavathi', 'Ednad · Kumbla'],
     lat: 12.6062,
